@@ -1,75 +1,79 @@
-# Personal Portfolio - alesito.dev
+# alesito.dev
 
-This repository contains the source code for my personal portfolio website, live at [alesito.dev](https://alesito.dev). It's a modern, performant, and multilingual site built with [Astro](https://astro.build/).
+Personal portfolio of **Alexander Ruiz Diaz** — live at **[alesito.dev](https://alesito.dev)**.
 
-## ✨ Key Features
+A fast, bilingual (ES/EN) static site built with [Astro](https://astro.build/) and deployed on Cloudflare Pages, with a small private admin panel to edit its content without touching code.
 
-- **🚀 Astro-Powered**: Built with the Astro web framework for a fast, content-focused experience with excellent performance (zero JavaScript by default).
-- **🌐 Multilingual Support**: Fully implemented internationalization (i18n) for English and Spanish content, with a language switcher component.
-- **🎨 Component-Based Architecture**: The UI is organized into reusable Astro components found in `src/components`, including a particle canvas background and a tech stack ticker.
-- **💻 Tech Showcase**: Displays my technical skills and social profiles using data from TypeScript files in `src/data`.
-- **🔧 TypeScript Integration**: The entire project uses TypeScript for robust and maintainable code.
+## ✨ Features
 
-## 🛠️ Tech Stack
+- **Static-first**: every public page is pre-rendered at build time; no JavaScript is shipped for the content itself.
+- **Bilingual (ES/EN)**: routes under `/es` and `/en`, UI strings in `src/i18n`, content stored side by side in both languages.
+- **Content as data**: *About me*, *Experience* and *Projects* live in `src/content/*.json`, validated with a Zod schema at build time — invalid content fails the build instead of being published.
+- **Admin panel (`/admin`)**: edit, add, hide, remove and reorder entries in both languages. Each save becomes a Git commit that triggers a new deploy.
+- **Details**: View Transitions, particle canvas background, tech-stack ticker, responsive layout.
 
-- **Framework**: [Astro](https://astro.build/)
-- **Language**: [TypeScript](https://www.typescriptlang.org/)
-- **Styling**: Standard CSS with modular stylesheets.
-- **Deployment**: Cloudflare (sitio estático + función para `/admin`, ver [ADMIN.md](ADMIN.md))
+## 🛠️ Tech stack
 
-## 📂 Project Structure
+| Area | Tools |
+| --- | --- |
+| Framework | Astro 5, TypeScript |
+| Styling | Plain CSS (modular stylesheets) |
+| Admin UI | Preact island (loaded only on `/admin`) |
+| Validation | Zod (shared by build, API and UI) |
+| Hosting | Cloudflare Pages + Pages Functions |
+| Auth | Cloudflare Access (Zero Trust) |
+| Content storage | This GitHub repository (via GitHub REST API) |
 
-The project follows a standard Astro project structure:
+## 🧭 How the admin panel works
+
+```
+/admin (Preact)  ──►  Cloudflare Access login
+      │
+      ▼
+/api/admin/content/:section   (Cloudflare Pages Function)
+      │  verifies the Access JWT, validates with Zod
+      ▼
+GitHub API commit → src/content/*.json → Cloudflare rebuilds the static site (~1 min)
+```
+
+Setup, secrets and maintenance are documented in **[ADMIN.md](ADMIN.md)**.
+
+## 📂 Project structure
 
 ```
 /
-├── public/              # Static assets (favicons, images)
+├── public/                  # Static assets (favicons, images, redirects)
 ├── src/
-│   ├── components/      # Reusable Astro components
-│   ├── data/            # Project data (profile, social links, tech stack)
-│   ├── i18n/            # Internationalization (JSON files and utils)
-│   ├── layouts/         # Base page layouts
-│   ├── pages/           # Site pages and routing
-│   └── styles/          # Global and component styles
-├── astro.config.mjs     # Astro configuration
-└── package.json         # Project dependencies and scripts
+│   ├── components/          # Astro components (+ admin/ Preact components)
+│   ├── content/             # Editable content: about, experience, projects (JSON)
+│   ├── data/                # Profile, social links, tech stack
+│   ├── i18n/                # UI translations and helpers
+│   ├── layouts/             # Base layout
+│   ├── lib/                 # Content schema, loaders, auth, GitHub repository
+│   ├── pages/               # /[lang], /admin and /api/admin routes
+│   └── styles/              # Global and component styles
+├── ADMIN.md                 # Admin panel setup guide
+├── astro.config.mjs
+└── wrangler.jsonc           # Cloudflare Pages runtime config
 ```
 
-## 🚀 Getting Started
+## 🚀 Getting started
 
-To run this project locally, follow these steps:
+```bash
+git clone https://github.com/Afard-max/alesito.dev.git
+cd alesito.dev
+npm install
+npm run dev        # http://localhost:4321
+```
 
-1.  **Clone the repository:**
+| Script | Description |
+| --- | --- |
+| `npm run dev` | Start the dev server |
+| `npm run build` | Build the site into `dist/` |
+| `npm run preview` | Preview the production build |
 
-    ```bash
-    git clone https://github.com/alex-rd/alesito.dev.git
-    ```
-
-2.  **Navigate to the project directory:**
-
-    ```bash
-    cd alesito.dev
-    ```
-
-3.  **Install dependencies:**
-
-    ```bash
-    npm install
-    ```
-
-4.  **Run the development server:**
-    ```bash
-    npm run dev
-    ```
-    This will start a local development server, usually at `http://localhost:4321`.
-
-### Available Scripts
-
-- `npm run dev`: Starts the local development server.
-- `npm run build`: Builds the site for production.
-- `npm run preview`: Serves the production build locally for previewing.
+To try the admin API locally, see *Desarrollo local* in [ADMIN.md](ADMIN.md).
 
 ## ✒️ Author
 
-- **Alexander Ruiz Diaz**
-- **Email**: [af.alexander.rd@gmail.com](mailto:af.alexander.rd@gmail.com)
+**Alexander Ruiz Diaz** — [alesito.dev](https://alesito.dev) · [af.alexander.rd@gmail.com](mailto:af.alexander.rd@gmail.com)
