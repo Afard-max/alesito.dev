@@ -15,7 +15,7 @@ This repository contains the source code for my personal portfolio website, live
 - **Framework**: [Astro](https://astro.build/)
 - **Language**: [TypeScript](https://www.typescriptlang.org/)
 - **Styling**: Standard CSS with modular stylesheets.
-- **Deployment**: (You can add your deployment platform here, e.g., Vercel, Netlify)
+- **Deployment**: Cloudflare (sitio estático + función para `/admin`, ver [ADMIN.md](ADMIN.md))
 
 ## 📂 Project Structure
 

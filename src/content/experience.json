@@ -1,0 +1,24 @@
+[
+  {
+    "id": "independent-contractor",
+    "date": { "es": "Presente", "en": "Present" },
+    "title": { "es": "Contratista Independiente", "en": "Independent Contractor" },
+    "tech": ["Desarrollo", "Lógica Algorítmica"],
+    "description": {
+      "es": "Ejecución de contrato laboral a término (4 meses) aplicando fundamentos analíticos para la optimización de procesos.",
+      "en": "Execution of a fixed-term employment contract (4 months) applying analytical fundamentals for process optimization."
+    },
+    "visible": true
+  },
+  {
+    "id": "open-source-developer",
+    "date": { "es": "2026", "en": "2026" },
+    "title": { "es": "Desarrollador Open Source", "en": "Open Source Developer" },
+    "tech": ["Python", "TypeScript", "Astro", "React"],
+    "description": {
+      "es": "Ingeniería, desarrollo y mantenimiento de múltiples soluciones de código abierto. La arquitectura de los proyectos abarca desde sistemas de análisis de datos (APIs REST) y procesamiento asíncrono de flujos multimedia, hasta plataformas interactivas para el aprendizaje técnico y sistemas algorítmicos de retención espaciada (SRS).",
+      "en": "Engineering, development, and maintenance of multiple open-source solutions. The project architecture ranges from data analysis systems (REST APIs) and asynchronous multimedia stream processing, to interactive platforms for technical learning and algorithmic spaced repetition systems (SRS)."
+    },
+    "visible": true
+  }
+]

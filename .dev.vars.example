@@ -1,0 +1,6 @@
+# Copia a .dev.vars (ignorado por git) para probar la API en local:
+#   npm run build && npx wrangler pages dev dist --compatibility-flags nodejs_compat
+# Usa una rama de prueba para no publicar mientras pruebas.
+GITHUB_TOKEN=github_pat_xxx
+GITHUB_BRANCH=admin-test
+ADMIN_DEV_BYPASS=true
