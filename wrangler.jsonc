@@ -1,0 +1,10 @@
+// Configuración de Cloudflare Pages versionada en el repo.
+// Los secretos (GITHUB_TOKEN, CF_ACCESS_*) NO van aquí: se cargan con
+// `npx wrangler pages secret put <NOMBRE> --project-name alesito-dev`.
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "alesito-dev",
+  "pages_build_output_dir": "./dist",
+  "compatibility_date": "2025-06-01",
+  "compatibility_flags": ["nodejs_compat"]
+}
