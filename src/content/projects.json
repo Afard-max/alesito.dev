@@ -1,16 +1,5 @@
 [
   {
-    "id": "mal-roulette",
-    "name": "MAL-ROULETTE",
-    "repoUrl": "https://github.com/Afard-max/mal-roulette",
-    "description": {
-      "es": "Aplicación de escritorio open-source diseñada para la selección estocástica de contenido audiovisual mediante la integración y consumo de la API REST de MyAnimeList.",
-      "en": "Open-source desktop application designed for stochastic audiovisual content selection through the integration and consumption of the MyAnimeList REST API."
-    },
-    "tags": ["Python", "API REST", "JSON"],
-    "visible": true
-  },
-  {
     "id": "mal-metrics",
     "name": "MAL-METRICS",
     "repoUrl": "https://github.com/Afard-max/malmetrics",
@@ -18,7 +7,11 @@
       "es": "Sistema de extracción, procesamiento y visualización de datos estadísticos para perfiles de MyAnimeList, enfocado en el análisis cuantitativo de hábitos de consumo.",
       "en": "System for extraction, processing, and visualization of statistical data for MyAnimeList profiles, focused on the quantitative analysis of consumption habits."
     },
-    "tags": ["Data Analysis", "Python", "API"],
+    "tags": [
+      "Data Analysis",
+      "Python",
+      "API"
+    ],
     "visible": true
   },
   {
@@ -29,7 +22,11 @@
       "es": "Reproductor de audio MP3 que procesa y reproduce flujos de medios en tiempo real a partir de enlaces de YouTube. La extracción de audio y resolución de metadatos opera en el backend utilizando el motor yt-dl.",
       "en": "MP3 audio player that processes and streams real-time media directly from YouTube links. Audio extraction and metadata resolution operate in the backend using the yt-dl engine."
     },
-    "tags": ["yt-dl", "Audio Processing", "Backend"],
+    "tags": [
+      "yt-dl",
+      "Audio Processing",
+      "Backend"
+    ],
     "visible": true
   },
   {
@@ -40,7 +37,11 @@
       "es": "Software interactivo enfocado en la optimización algorítmica para la adquisición, retención espacial y repaso sistemático de vocabulario y gramática del idioma japonés.",
       "en": "Interactive software focused on algorithmic optimization for the acquisition, spaced retention, and systematic review of Japanese language vocabulary and grammar."
     },
-    "tags": ["Web Tech", "SRS Algorithm", "Linguistics"],
+    "tags": [
+      "Web Tech",
+      "SRS Algorithm",
+      "Linguistics"
+    ],
     "visible": true
   },
   {
@@ -51,7 +52,11 @@
       "es": "Portfolio personal desarrollado bajo el paradigma Jamstack. Implementa generación de sitios estáticos (SSG), enrutamiento SPA mediante View Transitions y un sistema de internacionalización (i18n) en tiempo de compilación.",
       "en": "Personal portfolio developed under the Jamstack paradigm. Implements static site generation (SSG), SPA routing via View Transitions, and a compile-time internationalization (i18n) system."
     },
-    "tags": ["Astro", "TypeScript", "CSS Grid"],
+    "tags": [
+      "Astro",
+      "TypeScript",
+      "CSS Grid"
+    ],
     "visible": true
   },
   {
@@ -62,7 +67,11 @@
       "es": "Landing page interactiva construida para actuar como una hoja de ruta visual en el aprendizaje de desarrollo backend en Java 21. Incluye renderizado de fases y UI responsiva.",
       "en": "Interactive landing page built to serve as a visual roadmap for learning Java 21 backend development. Features phase rendering and responsive UI."
     },
-    "tags": ["React 18", "Vite", "CSS-in-JS"],
+    "tags": [
+      "React 18",
+      "Vite",
+      "CSS-in-JS"
+    ],
     "visible": true
   }
 ]
