@@ -66,6 +66,7 @@
     "id": "alesito-dev",
     "name": "ALESITO.DEV",
     "repoUrl": "https://github.com/Afard-max/alesito.dev",
+    "liveUrl": "https://alesito.dev/",
     "description": {
       "es": "Portfolio personal desarrollado bajo el paradigma Jamstack. Implementa generación de sitios estáticos (SSG), enrutamiento SPA mediante View Transitions y un sistema de internacionalización (i18n) en tiempo de compilación.",
       "en": "Personal portfolio developed under the Jamstack paradigm. Implements static site generation (SSG), SPA routing via View Transitions, and a compile-time internationalization (i18n) system."
