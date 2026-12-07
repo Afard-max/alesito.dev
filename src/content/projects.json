@@ -5,8 +5,8 @@
     "repoUrl": "https://github.com/Afard-max/sql-citadel-arena",
     "liveUrl": "https://afard-max.github.io/sql-citadel-arena/",
     "description": {
-      "es": "SQL Citadel Arena transforma el aprendizaje de MySQL 8.4 LTS en duelos tácticos de torres a 10 oleadas contra rivales simulados con dificultad progresiva. Desarrollado con Svelte 5 y Vite como PWA instalable, combina 11 reinos temáticos, 165 ejercicios validados con JSON Schema en 5 disciplinas interactivas, habilidades de combate, Grimorio de referencia, audio procedural con Web Audio API y soporte opcional de SSO y progreso multiusuario con SQLite para el ecosistema lecoverse.",
-      "en": "SQL Citadel Arena turns MySQL 8.4 LTS practice into tactical 10-wave tower duels against progressive AI rivals. Built with Svelte 5 and Vite as an installable PWA, it features 11 themed realms, 165 schema-validated challenges across 5 interactive disciplines, combat skills, a built-in SQL Grimoire, procedural Web Audio SFX, and optional SQLite-backed SSO and multi-user progress sync for the lecoverse ecosystem."
+      "es": "Juego web interactivo (SPA/PWA) con estética MOBA para dominar la sintaxis de MySQL 8.4 LTS mediante duelos de torres por oleadas, 11 módulos progresivos, 165 retos y 5 mecánicas de juego.",
+      "en": "MOBA-inspired interactive web game (SPA/PWA) for mastering MySQL 8.4 LTS syntax through wave-based tower duels, featuring 11 progressive modules, 165 challenges, and 5 game mechanics."
     },
     "tags": [
       "Svelte",
